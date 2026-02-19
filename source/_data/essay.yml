@@ -1,0 +1,63 @@
+- title: 即刻短文
+  subTitle: 小汪的日常生活。
+  tips: 随时随地，分享生活
+  buttonText: 关于我
+  buttonLink: /about/
+  limit: 30
+  home_essay: true
+  top_background: https://gitlab.com/asdfghkl12345/img/-/raw/main/pictures/2024/10/27_12_52_47_%E3%80%90%E5%93%B2%E9%A3%8E%E5%A3%81%E7%BA%B8%E3%80%912024-10-27_12_52_21.png
+  essay_list:
+    - content: 看了看安知鱼文档，试了一下短标签，操作失误，报错了几次😅，不知道为什么注释错误代码不行，直接报错，好在最后还是解决了，记录一下。
+      date: 2024/08/09
+    - content: telegraph不能用了，接口改了，等待着原作者修复，现在先用着helloimg图床。
+      date: 2024/09/22
+    - content: 发现一个洛谷的一个问题，有点想笑，这个-1天是什么鬼呀！
+      image:
+        - https://www.helloimg.com/i/2024/09/22/66ef9b5654e42.png
+      date: 2024/09/22
+    - content: telegraph终于能用了，以后就继续用telegraph图床了。自搭就是好，就是有点麻烦（看来我之前以为搞完就会重置图片多余了）。
+      date: 2024/09/28
+    - content: 祝祖国母亲生日快乐！！！
+      date: 2024/10/01
+    - content: 你们觉得评论系统用twikoo好还是waline好呢？可以发到留言板看一下，现在还用着waline。
+      date: 2024/10/01
+    - content: telegraph图床项目修了个寂寞，不知道为什么，上传之后不到一天网址就会404 not found，现在只能用helloimg了。
+      date: 2024/10/04
+    - content: 我发现微软的skype里面有一个必应copilot，2023年说“对此用户不可用”就是封禁中国大陆呗，当时看到试了一下不行，现在居然行了，微软有点搞笑。
+      image:
+        - https://www.helloimg.com/i/2024/10/04/66ff88921a0ee.png
+      date: 2024/10/04
+    - content: 这次把图床换到了picgo+gitlab，访问速度有所提高，而且上传很快(qwq)。
+      date: 2024/10/27
+    - content: 洛谷梅开二度，笑死我了，免得你们说我改浏览器页面，所以这次我搞了一个视频和图片（图片是在视频里截的，有点糊因为我录完之后就打卡了，没那个界面了😅）：
+      video: 
+        - https://gitlab.com/asdfghkl12345/img/-/raw/main/pictures/2024/10/27_11_49_10_bandicam%202024-10-27%2011-08-44-780.mp4
+      image:
+        - https://wxw.wxiaow.us.kg/i/2025/01/16/326614.png
+      date: 2024/10/27
+    - content: 快元旦啦！！！！！！！！
+      date: 2024/12/31
+    - content: 2024年过去了，祝大家新年快乐！
+      date: 2025/01/01
+    - content: 用serv00搭建了若梦图床，速度很快，就是免费的3G空间有点小，以后尽量用这个图床。(下次如果还能再薅一个主机，就继续搭建 qwq) [补充：现在serv00已经挂了呜呜呜]
+      date: 2025/01/16
+      image:
+        - https://wxw.wxiaow.us.kg/i/2025/01/16/157397.webp
+    - content: 分享一个好听的混音
+      date: 2025/04/04
+      video: 
+        - https://player.bilibili.com/player.html?isOutside=true&aid=769685024&bvid=BV1hr4y1G762&cid=736551221&p=1&danmaku=0&high_quality=1&muted=0%autoplay=0
+    - content: 时间过的真快，转眼间就毕业了吗……
+      date: 2025/07/05
+    - content: 看了罗小黑战记大电影，真是太好看辣！！！！
+      date: 2025/07/20
+      image:
+        - https://inews.gtimg.com/om_bt/OYiGbBsPQhupUDy5naVewbe3cRjCS5YJUdrVIz1bBySX8AA/0
+    - content: 祝祖国母亲生日快乐！！！居然又过了一年吗？
+      date: 2025/10/01
+    - content: 跨年了！
+      date: 2026/01/01
+    - content: 终于考完试补完课放假了!
+      date: 2026/02/04
+    - content: 终于AC了qwq 链接:https://www.luogu.com.cn/record/262784210
+      date: 2026/02/12

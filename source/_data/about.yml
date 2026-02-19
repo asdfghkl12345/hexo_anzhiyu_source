@@ -1,0 +1,102 @@
+- class_name: 关于页
+  subtitle: 如果生活没有亮光，那我便拿盏灯照亮✨
+  avatarImg: https://images.wxiaow.top/picture/avatar.webp
+  avatarSkills:
+    left:
+      - 🤖️ 数码科技爱好者
+      - 🔍 分享与热心帮助
+      - 🏠 家庭懂吃最在行
+      - 🔨 设计开发N条龙
+    right:
+      - 爱探究编程秘密 💻
+      - 非常会照猫画虎 🐱
+      - 喜欢尝试新事物 🎉
+      - 身形不壮力气大 💢
+  name: 汪小汪
+  description: 是一名 学生，博主。
+  aboutsiteTips:
+    tips: 追求
+    title1: 源于
+    title2: 热爱而去 感受
+    word:
+      - 学习
+      - 生活
+      - 程序
+      - 旅行
+  helloAbout: Wangxiaowang
+  skillsTips:
+    tips: 技能
+    title: 开启创造力
+  careers:
+    tips: 生涯
+    title: 无限进步
+    list:
+      - desc: 幼儿园
+        color: "#357ef5"
+      - desc: 小学
+        color: "#23d1ae"
+    img: https://wmimg.com/i/1169/2025/01/6781e5f688ae2.png
+  statistic:
+    link: /archives
+    text: 文章隧道
+    cover: https://bu.dusays.com/2023/05/01/644f4b037b930.jpg
+  map:
+    title: 我现在住在
+    StrengthenTitle: 中国，某地
+    background: https://img.wxiaow.dpdns.org/home.png
+    backgroundDark: https://img.wxiaow.dpdns.org/home.png
+  selfInfo:
+    selfInfoTips1: 生于
+    selfInfoContentYear: 2012
+    selfInfoTips2: 爱玩电脑的小孩
+    selfInfoContent2: 科技与前沿
+    selfInfoTips3: 现在职业
+    selfInfoContent3: 初一学牲
+  personalities:
+    author_name: 竞选者
+    personality_type: ENFP-A
+    photo_url: https://image.wxiaow.us.kg/file/46d15af2f77bc0e62a463.png
+    personality_img: https://www.16personalities.com/static/images/personality-types/avatars/enfp-campaigner-female.svg?v=3
+    name_url: https://www.16personalities.com/ch/enfp-人格
+  maxim:
+    maxim_tips: 座右铭
+    maxim_top: 生活美好，
+    maxim_bottom: 每天都是新开始。
+  buff:
+    buff_tips: 特长
+    buff_top: 能搞出一些让人脑子宕机的迷惑操作
+    buff_bottom: 对于电脑的喜爱 MAX
+  game:
+    game_tips: 爱好游戏
+    game_title: Minecraft
+    game_uid: 没买正版账号
+    game_bg: https://img-baofun.zhhainiao.com/fs/89ce487b74da31797c19a3dc4ffc0d79.jpg
+  comic:
+    comic_tips: 爱好番剧
+    comic_title: 追番
+    comic_list:
+      - name: 刺客伍六七
+        href: https://www.bilibili.com/bangumi/media/md6360
+        cover: https://img.wxiaow.dpdns.org/scissor-seven.webp
+      - name: 刺客伍六七之记忆碎片
+        href: https://www.bilibili.com/bangumi/media/md2967
+        cover: https://img.wxiaow.dpdns.org/scissor-seven-memory.webp
+      - name: 那年那兔那些事儿1
+        href: https://www.bilibili.com/bangumi/media/md1689
+        cover: https://img.wxiaow.dpdns.org/year-hare-affair-1.webp
+      - name: 那年那兔那些事儿7
+        href: https://www.bilibili.com/bangumi/media/md24491383
+        cover: https://img.wxiaow.dpdns.org/year-hare-affair-7.webp
+      - name: 罗小黑战记
+        href: https://www.bilibili.com/bangumi/media/md1733
+        cover: https://img.wxiaow.dpdns.org/the-legend-of-hei.webp
+  like:
+    like_tips: 关注偏好
+    like_title: 数码科技
+    like_bg: https://bu.dusays.com/2022/12/06/638f5f05ce1f7.jpg
+    like_bottom: 手机、电脑软硬件
+  music:
+    music_tips: 音乐偏好
+    music_title: 周杰伦，外语，安静舒缓，电音
+    music_bg: https://image.wxiaow.us.kg/file/2ef6d5f2fcf66841760a8.jpg
+    music_link: /music/?id=12373023210&server=netease

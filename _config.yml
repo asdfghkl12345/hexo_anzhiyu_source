@@ -1,0 +1,244 @@
+# Hexo Configuration
+## Docs: https://hexo.io/docs/configuration.html
+## Source: https://github.com/hexojs/hexo/
+
+# Site
+title: wxiaow
+subtitle: '抛开烦恼，快乐生活'
+description: ''
+keywords:
+author: Wxiaow
+language: zh-CN
+timezone: ''
+
+all_minifier: false
+
+
+feed:
+  enable: true
+  type: atom
+  path: atom.xml
+  limit: 20
+  hub:
+  content:
+  content_limit: 
+  content_limit_delim: ' '
+  order_by: -date
+  icon: icon.png
+  autodiscovery: true
+  template:
+
+# URL
+## Set your site url here. For example, if you use GitHub Page, set url as 'https://username.github.io/project'
+url: https://www.wxiaow.top/
+permalink: posts/:abbrlink/
+permalink_defaults:
+pretty_urls:
+  trailing_index: true # Set to false to remove trailing 'index.html' from permalinks
+  trailing_html: true # Set to false to remove trailing '.html' from permalinks
+
+# Directory
+source_dir: source
+public_dir: public
+tag_dir: tags
+archive_dir: archives
+category_dir: categories
+code_dir: downloads/code
+i18n_dir: :lang
+skip_render:
+
+# Writing
+new_post_name: :title.md # File name of new posts
+default_layout: post
+titlecase: false # Transform title into titlecase
+external_link:
+  enable: true # Open external links in new tab
+  field: site # Apply to the whole site
+  exclude: ''
+filename_case: 0
+render_drafts: false
+post_asset_folder: true
+marked:
+  prependRoot: true
+  postAsset: true
+relative_link: false
+future: true
+syntax_highlighter: highlight.js
+highlight:
+  line_number: true
+  auto_detect: false
+  tab_replace: ''
+  wrap: true
+  hljs: false
+prismjs:
+  preprocess: true
+  line_number: true
+  tab_replace: ''
+
+# Home page setting
+# path: Root path for your blogs index page. (default = '')
+# per_page: Posts displayed per page. (0 = disable pagination)
+# order_by: Posts order. (Order by date descending by default)
+index_generator:
+  path: ''
+  per_page: 10
+  order_by: -date
+
+# Category & Tag
+default_category: uncategorized
+category_map:
+tag_map:
+
+# Metadata elements
+## https://developer.mozilla.org/en-US/docs/Web/HTML/Element/meta
+meta_generator: true
+
+# Date / Time format
+## Hexo uses Moment.js to parse and display date
+## You can customize the date format as defined in
+## http://momentjs.com/docs/#/displaying/format/
+date_format: YYYY-MM-DD
+time_format: HH:mm:ss
+## updated_option supports 'mtime', 'date', 'empty'
+updated_option: 'mtime'
+
+# Pagination
+## Set per_page to 0 to disable pagination
+per_page: 10
+pagination_dir: page
+
+# Include / Exclude file(s)
+## include:/exclude: options only apply to the 'source/' folder
+include:
+exclude:
+ignore:
+
+# Extensions
+## Plugins: https://hexo.io/plugins/
+## Themes: https://hexo.io/themes/
+theme: anzhiyu
+
+# Deployment
+## Docs: https://hexo.io/docs/one-command-deployment
+deploy:
+  type: git
+  repo: git@github.com:asdfghkl12345/hexo_anzhiyu.git
+  branch: main
+
+#envelope_comment
+#seehttps://akilar.top/posts/e2d3c450/
+envelope_comment:
+  enable: true #控制开关
+  custom_pic:
+    cover: https://npm.elemecdn.com/hexo-butterfly-envelope/lib/violet.jpg #信笺头部图片
+    line: https://npm.elemecdn.com/hexo-butterfly-envelope/lib/line.png #信笺底部图片
+    beforeimg: https://npm.elemecdn.com/hexo-butterfly-envelope/lib/before.png # 信封前半部分
+    afterimg: https://npm.elemecdn.com/hexo-butterfly-envelope/lib/after.png # 信封后半部分
+  message: #信笺正文，多行文本，写法如下
+    - 有什么想问的？
+    - 有什么想说的？
+    - 有什么想吐槽的？
+    - 哪怕是有什么想吃的，都可以告诉我哦~
+  bottom: 自动书记人偶竭诚为您服务！ #仅支持单行文本
+  height: #1024px，信封划出的高度
+  path: #【可选】comments 的路径名称。默认为 comments，生成的页面为 comments/index.html
+  front_matter: #【可选】comments页面的 front_matter 配置
+    title: 留言板
+    comments: true
+    top_img: false
+    type: envelope
+  
+  abbrlink:
+	alg: crc32   #算法： crc16(default) and crc32
+	rep: hex
+
+
+# markdown:
+#   render:
+#     html: true # Doesn't escape HTML content so the tags will appear as html.
+#     xhtmlOut: false # Parser will not produce XHTML compliant code.
+#     breaks: true # Parser produces `<br>` tags every time there is a line break in the source document.
+#     linkify: false # Returns text links as text.
+#     typographer: true # Substitution of common typographical elements will take place.
+#     quotes: '“”‘’' # "double" will be turned into “single”
+#                    # 'single' will be turned into ‘single’
+#   plugins:
+#     - markdown-it-abbr
+#     - markdown-it-checkbox # 本行启用了 checkbox 插件
+#     - markdown-it-emoji # 如果你想在 md 中使用 emoji 表情的话，需要另外下载相关插件
+#     - markdown-it-footnote
+#     - markdown-it-ins
+#     - markdown-it-sub
+#     - markdown-it-sup
+#   anchors:
+#     level: 2 # Minimum level for ID creation. (Ex. h2 to h6)
+#     collisionSuffix: 'v' # A suffix that is prepended to the number given if the ID is repeated.
+#     permalink: true # If true, creates an anchor tag with a permalink besides the heading.
+#     permalinkClass: header-anchor # Class used for the permalink anchor tag.
+#     permalinkSymbol: ¶ # The symbol used to make the permalink.
+# aiexcerpt:
+#   default_enable: false
+#   custom: true
+#   api: https://free.gpt.ge/v1/
+#   token: sk-1aBmeXsZ44c8giiG53Bd328d67A54c2dA8289a54C8F96431
+#   model: 
+#   prompt: '你是一个摘要生成工具，你需要解释我发送给你的内容，不要换行，不要超过200字，只需要介绍文章的内容，不需要提出建议和缺少的东西。请用中文回答，输出的内容开头为“ai: 这篇文章介绍了”'
+#   ignoreEl: [
+#     'table', 'pre', 'figure'
+#   ]
+#   max_token: 2000,
+# hexo_ai_abstract:
+#   enable: 'on' # ['auto', 'on', 'off']
+#   apiKey: 'sk-C5mfMn3le1ANWit4UTB8B7JsstzM89PkPFuoOkic9XcksXFE'
+#   apiUrl: 'https://api.chatanywhere.tech/v1'
+#   model: 'gpt-3.5-turbo'
+#   prompt: 'You are a highly skilled AI trained in language comprehension and summarization. I would like you to read the text delimited by triple quotes and summarize it into a concise abstract paragraph. Aim to retain the most important points, providing a coherent and readable summary that could help a person understand the main points of the discussion without needing to read the entire text. Please avoid unnecessary details or tangential points. Only give me the output and nothing else. Do not wrap responses in quotes. Respond in the Chinese language.'
+#   ignoreEl: [
+#     'table', 'pre', 'figure'
+#   ]
+#   ignores:
+#     byTitle: [ '{{title}}' ]
+#     byTag: [ 'about', 'encrypt' ]
+#     byAttribute: ['password']
+#   inject: 
+#     anchor: '<!-- more -->'
+#     front: True 
+#   maxTokens: 5000
+
+# hexo-safego安全跳转插件
+# see https://blog.liushen.fun/posts/1dfd1f41/
+hexo_safego:
+  # 基本功能设置
+  general:
+    enable: true                # 启用插件
+    enable_base64_encode: true  # 使用 Base64 编码
+    enable_target_blank: true   # 打开新窗口
+  # 安全设置
+  security:
+    url_param_name: 'u'         # URL 参数名
+    html_file_name: 'go.html'   # 重定向页面的文件名
+    ignore_attrs:               # 忽略处理的 HTML 属性
+      - 'data-fancybox'
+      - 'welcome-info'
+  # 容器与页面设置
+  scope:
+    apply_containers:           # 应用的容器选择器
+      - '#article-container'
+    apply_pages:                # 应用的页面路径
+      - "/posts/"
+    exclude_pages:              # 排除的页面路径
+  # 域名白名单
+  whitelist:
+    domain_whitelist:           # 允许的白名单域名
+      # - "qyliu.top"
+      # - "liushen.fun"
+  # 页面外观设置
+  appearance:
+    avatar: https://images.wxiaow.top/picture/avatar.webp    # 头像路径
+    title: "wxiaow"            # 页面标题
+    subtitle: "安全中心"         # 页面副标题
+    darkmode: false             # 是否启用深色模式
+    countdowntime: 10           # 倒计时秒数
+  # 调试设置
+  debug:
+    enable: false               # 启用调试模式

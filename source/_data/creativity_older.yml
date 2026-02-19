@@ -1,0 +1,50 @@
+- class_name: 开启创造力
+  creativity_list:
+    - name: GPT4
+      color: "#fff"
+      icon: https://images.wxiaow.us.kg/creativity/GPT4.png
+    - name: HuggingFace
+      color: "#fff"
+      icon: https://images.wxiaow.us.kg/creativity/huggingface.png
+    - name: Vue.js
+      color: "#6c48ba"
+      icon: https://images.wxiaow.us.kg/creativity/vue.png
+    - name: Node
+      color: "#333"
+      icon: https://npm.elemecdn.com/anzhiyu-blog@2.1.1/img/svg/node-logo.svg
+    - name: Hexo
+      color: "#fff"
+      icon: https://images.wxiaow.us.kg/creativity/hexo.png
+    - name: Pinia
+      color: "#fff"
+      icon: https://npm.elemecdn.com/anzhiyu-blog@2.0.8/img/svg/pinia-logo.svg
+    - name: Python
+      color: "#fff"
+      icon: https://bu.dusays.com/2023/04/09/643293b1230f7.png
+    - name: Vite
+      color: "#937df7"
+      icon: https://npm.elemecdn.com/anzhiyu-blog@2.0.8/img/svg/vite-logo.svg
+    - name: Docker
+      color: "#0092E6"
+      icon: https://images.wxiaow.us.kg/creativity/docker.png
+    - name: Vscode
+      color: "#e2ffff"
+      icon: https://images.wxiaow.us.kg/creativity/vscode.png
+    - name: Vercel
+      color: "#fff"
+      icon: https://images.wxiaow.us.kg/creativity/vercel.png
+    - name: Claude
+      color: "#B1886C"
+      icon: https://images.wxiaow.us.kg/creativity/claudeai.png
+    - name: Zeabur
+      color: "#000000"
+      icon: https://images.wxiaow.us.kg/creativity/zeabur.png
+    - name: Bing
+      color: "#fff"
+      icon: https://images.wxiaow.us.kg/creativity/bingai.png
+    - name: Git
+      color: "#df5b40"
+      icon: https://bu.dusays.com/2023/04/09/643293b10ccdd.webp
+    - name: Github
+      color: "#fff"
+      icon: https://images.wxiaow.us.kg/creativity/Github.png

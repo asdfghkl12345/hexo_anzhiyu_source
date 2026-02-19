@@ -1,0 +1,50 @@
+- class_name: 开启创造力
+  creativity_list:
+    - name: GPT4
+      color: "#fff"
+      icon: https://s2.loli.net/2025/01/03/2HwYzCknb8X1VAU.png
+    - name: HuggingFace
+      color: "#fff"
+      icon: https://s2.loli.net/2025/01/03/H8ikoy5KfQSB6gC.png
+    - name: Vue.js
+      color: "#6c48ba"
+      icon: https://s2.loli.net/2025/01/03/m2ckW35eUsN7oaz.png
+    - name: Node
+      color: "#333"
+      icon: https://npm.elemecdn.com/anzhiyu-blog@2.1.1/img/svg/node-logo.svg
+    - name: Hexo
+      color: "#fff"
+      icon: https://s2.loli.net/2025/01/03/JjXNpqehv9P4baV.png
+    - name: Pinia
+      color: "#fff"
+      icon: https://npm.elemecdn.com/anzhiyu-blog@2.0.8/img/svg/pinia-logo.svg
+    - name: Python
+      color: "#fff"
+      icon: https://bu.dusays.com/2023/04/09/643293b1230f7.png
+    - name: Vite
+      color: "#937df7"
+      icon: https://npm.elemecdn.com/anzhiyu-blog@2.0.8/img/svg/vite-logo.svg
+    - name: Docker
+      color: "#0092E6"
+      icon: https://s2.loli.net/2025/01/03/Uu2FjJ9KIRPEs6t.png
+    - name: Vscode
+      color: "#e2ffff"
+      icon: https://s2.loli.net/2025/01/03/mhqdn8VQ67lgB59.png
+    - name: Vercel
+      color: "#fff"
+      icon: https://s2.loli.net/2025/01/03/BHJUevN5wVCMurq.png
+    - name: Claude
+      color: "#B1886C"
+      icon: https://s2.loli.net/2025/01/15/CIG8bPRVzSsMXHw.png
+    - name: Zeabur
+      color: "#000000"
+      icon: https://s2.loli.net/2025/01/15/dWNuoV9JUrRDYHs.png
+    - name: Bing
+      color: "#fff"
+      icon: https://s2.loli.net/2025/01/03/JjXNpqehv9P4baV.png
+    - name: Git
+      color: "#df5b40"
+      icon: https://bu.dusays.com/2023/04/09/643293b10ccdd.webp
+    - name: Github
+      color: "#fff"
+      icon: https://s2.loli.net/2025/01/15/qAnjHUZaeRLBrfJ.png

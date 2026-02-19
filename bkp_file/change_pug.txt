@@ -1,0 +1,10 @@
+D:\hexo_anzhiyu\themes\anzhiyu\layout\includes\head.pug | head_bkp.pug//umami
+D:\hexo_anzhiyu\themes\anzhiyu\source\css\_page\about.styl | about_bkp.styl  //umami
+D:\hexo_anzhiyu\themes\anzhiyu\layout\includes\page\about.pug | about_bkp.pug //umami
+D:\hexo_anzhiyu\source\_data\creativity.yml  //改成路过图床
+D:\hexo_anzhiyu\themes\anzhiyu\layout\includes\layout.pug | layout_bkp.pug  //对联
+D:\hexo_anzhiyu\themes\anzhiyu\layout\includes\loading\fullpage-loading.pug |fullpage-loading_bkp.pug //对联
+D:\hexo_anzhiyu\themes\anzhiyu\layout\includes\header\index.pug | index_bkp_1.pug   //没用的
+D:\hexo_anzhiyu\themes\anzhiyu\layout\includes\widget\index.pug | index_bkp.pug    //加上了诗词，去掉微信
+D:\hexo_anzhiyu\themes\anzhiyu\source\css\_page\homepage.styl | homepage_bkp.styl
+D:\hexo_anzhiyu\themes\anzhiyu\source\js\main.js |main_bkp.js
