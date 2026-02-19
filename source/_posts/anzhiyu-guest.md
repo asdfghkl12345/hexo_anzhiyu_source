@@ -14,12 +14,12 @@ cover: https://images.wxiaow.top/hexo_cover/%E6%AC%A2%E8%BF%8E%E5%85%89%E4%B8%B4
 我发现他的网站上居然有来访者标签！！所以经过我一阵网上冲浪，得知了这个东西怎么捣鼓。
 
 他的博客截图：
-![mc_sep.png](https://cdn.smartcis.cn/npm/wxw-blog@1.0.7/05-post-01.png)
+![mc_sep.png](anzhiyu-guest/05-post-01.png)
 
 仿造成果：
-![wxiaow.png](https://cdn.smartcis.cn/npm/wxw-blog@1.0.7/05-post-02.png)
+![wxiaow.png](anzhiyu-guest/05-post-02.png)
 
-简直一毛一样好吧。我可真是个天才！！
+简直一毛一样。
 
 由于我是一个重视隐私的人，所以有关图片隐蔽信息IP已做处理，但是真实访问时没有隐蔽的哟~。
 

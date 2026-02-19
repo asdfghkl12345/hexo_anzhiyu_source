@@ -9,7 +9,7 @@ cover: https://images.wxiaow.top/hexo_cover/%E4%B8%BB%E9%A2%98%E7%BE%8E%E5%8C%96
 ai:
   - 这篇文章介绍了一个美化Hexo博客主题的教程，作者通过找到一位博主的漂亮博客，决定使用相同的主题Anzhiyu。教程包括安装主题和一些美化步骤，如在配置文件中设置语言为中文、添加加载动画和技能展示等功能。还介绍了如何配置音乐播放器，包括设置音乐平台和音乐单ID等。整个过程通过修改主题配置文件和添加特定代码来实现博客界面的个性化美化。
 ---
-最近不是搞了一个hexo-next主题来当博客吗？按照网上的教程美化过后感觉总差点啥，于是乎我就找到了一位up主：神烦老狗，他的博客我感觉很美观。[这是链接老狗博客的链接](https://blog.laogou717.com)
+最近不是搞了一个hexo-next主题来当博客吗？按照网上的教程美化过后感觉总差点啥，于是乎我就找到了一位up主：神烦老狗，他的博客我感觉很美观。[这是老狗博客的链接](https://blog.laogou717.com)
 经过一番查找,我发现了他的hexo主题是Anzhiyu,于是我就尝试着把我的博客主题换成Anzhiyu,经过一番努力,终于成功了,下面就是我的美化教程整理,希望对你们有所帮助。(全部来自官方文档)
 
 ## 1. 安装Anzhiyu主题
@@ -42,19 +42,19 @@ preloader:
   creativity_list:
     - name: GPT4
       color: "#fff"
-      icon: https://image.wxiaow.us.kg/file/2af3ac9420ef0d36145da.png
+      icon: https://s21.ax1x.com/2025/01/25/pEEa8mQ.png
     - name: HuggingFace
       color: "#fff"
-      icon: https://image.wxiaow.us.kg/file/34da81d5a5302755252dc.png
+      icon: https://s21.ax1x.com/2025/01/25/pEEaJTs.png
     - name: Vue.js
       color: "#6c48ba"
-      icon: https://image.wxiaow.us.kg/file/839480b1ec522e6468f75.png
+      icon: https://s21.ax1x.com/2025/01/24/pEEm55j.png
     - name: Node
       color: "#333"
       icon: https://npm.elemecdn.com/anzhiyu-blog@2.1.1/img/svg/node-logo.svg
     - name: Hexo
       color: "#fff"
-      icon: https://image.wxiaow.us.kg/file/c3b029a792514d9627d7b.png
+      icon: https://s21.ax1x.com/2025/01/24/pEEmRr8.png
     - name: Pinia
       color: "#fff"
       icon: https://npm.elemecdn.com/anzhiyu-blog@2.0.8/img/svg/pinia-logo.svg
@@ -66,28 +66,28 @@ preloader:
       icon: https://npm.elemecdn.com/anzhiyu-blog@2.0.8/img/svg/vite-logo.svg
     - name: Docker
       color: "#0092E6"
-      icon: https://image.wxiaow.us.kg/file/45ce29545154654fe8cea.png
+      icon: https://s21.ax1x.com/2025/01/24/pEEmWqS.png
     - name: Vscode
       color: "#e2ffff"
-      icon: https://image.wxiaow.us.kg/file/df7fd347b249820b5f662.png
+      icon: https://s21.ax1x.com/2025/01/25/pEEaGwj.png
     - name: Vercel
       color: "#fff"
-      icon: https://image.wxiaow.us.kg/file/f0db8d4f607da8d4062db.png
+      icon: https://s21.ax1x.com/2025/01/24/pEEm4aQ.png
     - name: Claude
       color: "#B1886C"
-      icon: https://image.wxiaow.us.kg/file/0e53e2334483af0391b65.png
+      icon: https://s21.ax1x.com/2025/01/24/pEEmy8I.png
     - name: Zeabur
       color: "#000000"
-      icon: https://image.wxiaow.us.kg/file/7fb97c16b8f284bc1cb0a.png
+      icon: https://s21.ax1x.com/2025/01/24/pEEmoPs.png
     - name: Bing
       color: "#fff"
-      icon: https://image.wxiaow.us.kg/file/412427add9d6fdfc0f5cb.png
+      icon: https://s21.ax1x.com/2025/01/24/pEEm62t.png
     - name: Git
       color: "#df5b40"
       icon: https://bu.dusays.com/2023/04/09/643293b10ccdd.webp
     - name: Github
       color: "#fff"
-      icon: https://image.wxiaow.us.kg/file/7db5b854d3a4cb270137d.png
+      icon: https://s21.ax1x.com/2025/01/24/pEEmhVg.png
 ```
 
 就可以在首页的左侧看到技能点点播了。

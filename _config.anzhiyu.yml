@@ -1262,8 +1262,8 @@ inject:
     - <link rel="stylesheet" href="/css/twikoo.css">
     - <link rel="stylesheet" href="/css/chinese-new-year.css">
     # - <link rel="stylesheet" href="/css/footerbar.css">
-    - <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/js-heo@1.0.11/poem/poem.css"> 
-    - <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/js-heo@1.0.11/mainColor/heoMainColor.css"> 
+    - <link rel="stylesheet" type="text/css" href="https://cdn.jsdmirror.com/npm/js-heo@1.0.11/poem/poem.css"> 
+    - <link rel="stylesheet" type="text/css" href="https://cdn.jsdmirror.com/npm/js-heo@1.0.11/mainColor/heoMainColor.css"> 
     - <link rel="stylesheet" href="/css/poem.css">
   bottom:
     - <script defer pjax src="/js/welcome.js"></script>
@@ -1355,7 +1355,7 @@ CDN:
     # canvas_fluttering_ribbon:
     # canvas_nest:
     # lazyload:
-    instantpage: https://lf26-cdn-tos.bytecdntp.com/cdn/expire-1-M/instant.page/5.1.0/instantpage.js
+    instantpage: https://cdn.jsdmirror.com/npm/instant.page@latest/instantpage.js
     # typed:
     # pangu:
     # fancybox_css:

@@ -20,11 +20,11 @@ ai:
 
 就是下面这个东西：
 
-![](deepseek/07-post-01.png)
+![](deepseek/06-post-01.png)
 
 这个大模型最近不是很火吗,所以导致他的官网总是会出现以下情况：
 
-![](deepseek/07-post-02.png)
+![](deepseek/06-post-02.png)
 
 So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
@@ -35,11 +35,11 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 原先截图：
 
-![](deepseek/07-post-03.png)
+![](deepseek/06-post-03.png)
 
 现截图：
 
-![](deepseek/07-post-15.png)
+![](deepseek/06-post-15.png)
 
 此网站已不再提供671B满血版deepseek模型 呜呜呜  
 当然如果想用一下其他的模型那也可以
@@ -53,7 +53,7 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 网址：[https://xiaoyi.huawei.com/](https://xiaoyi.huawei.com/)
 
-![](deepseek/07-post-04.png)
+![](deepseek/06-post-04.png)
 
 这个网址提供了3种模式:
 
@@ -72,7 +72,7 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 网址：[https://chat.baidu.com/search](https://chat.baidu.com/search)
 
-![](deepseek/07-post-05.png)
+![](deepseek/06-post-05.png)
 
 是否需要登录账号：否
 
@@ -88,7 +88,7 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 网址: [https://bot.n.cn/](https://bot.n.cn/)
 
-![](deepseek/07-post-06.png)
+![](deepseek/06-post-06.png)
 
 这个网站提供两种deepseek模型：
 - DeepSeek-R1-联网满血版
@@ -114,7 +114,7 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 需要注册,由于是外国的网站,所以大陆经常卡到爆炸,建议使用Github 登录
 如遇到google redirecting问题,请耐心等待,等个4~5分钟就好了。
 
-![](deepseek/07-post-13.png)
+![](deepseek/06-post-13.png)
 
 是否需要登录账号：是
 
@@ -128,11 +128,11 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 网址：[https://yuanbao.tencent.com/](https://yuanbao.tencent.com/)
 
-![](deepseek/07-post-07.png)
+![](deepseek/06-post-04.png)
 
 是满血版,但prompt不太一样,且添加了知识库,看看他的思考过程吧：
 
-![](deepseek/07-post-08.png)
+![](deepseek/06-post-08.png)
 
 是否需要登录账户：是
 
@@ -144,7 +144,7 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 网址：[https://gitcode.com/ai](https://gitcode.com/ai)
 
-![](deepseek/07-post-16.png)
+![](deepseek/06-post-16.png)
 
 是否需要登录账号：是
 
@@ -155,7 +155,7 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 网址：[https://www.wenxiaobai.com/](https://www.wenxiaobai.com/)
 
-![](deepseek/07-post-09.png)
+![](deepseek/06-post-09.png)
 
 访问速度一般,答复速度较快
 
@@ -169,7 +169,7 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 网址：[https://zhida.zhihu.com/](https://zhida.zhihu.com/)
 
-![](deepseek/07-post-22.png)
+![](deepseek/06-post-22.png)
 
 ### 几个搜索AI
 
@@ -177,7 +177,7 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 网址：[https://www.tiangong.cn/](https://www.tiangong.cn/)
 
-![](deepseek/07-post-10.png)
+![](deepseek/06-post-10.png)
 
 访问快,答复较快
 
@@ -191,7 +191,7 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 网址：[https://metaso.cn/](https://metaso.cn/)
 
-![](deepseek/07-post-11.png)
+![](deepseek/06-post-11.png)
 
 需开启{% checkbox checked, 长文本·R1 %} 才能享受deepseek满血版哦(●'◡'●)
 
@@ -215,15 +215,15 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 咳咳,总之注册完成之后,我们再打开这个网页:[https://cloud.siliconflow.cn/account/ak](https://cloud.siliconflow.cn/account/ak)
 
 新建一个API:
-![](deepseek/07-post-18.png)
-![](deepseek/07-post-19.png)
+![](deepseek/06-post-18.png)
+![](deepseek/06-post-19.png)
 复制一下.
-![](deepseek/07-post-20.png)
+![](deepseek/06-post-20.png)
 然后打开cherry-stduio的设置页面.
 
 点击左下角小齿轮(高亮的那个),进入设置,选择硅基流动,填入我们的API密钥,新建一个对话,就可以欢快的聊天啦.
 
-![](deepseek/07-post-21.png)
+![](deepseek/06-post-21.png)
 
 
 
@@ -233,29 +233,29 @@ So这篇文章就整理了几个网上的deepseek满血版和API接入方法
 
 注册一下,搞一个API密钥先：
 
-![](deepseek/07-post-23.png)
+![](deepseek/06-post-23.png)
 点击蓝色按钮,跳转到另一界面：
-![](deepseek/07-post-24.png)
+![](deepseek/06-post-24.png)
 给你的密钥取个名字,也可以跟我一样叫model's apikey：
-![](deepseek/07-post-25.png)
+![](deepseek/06-post-25.png)
 点击确定,就创建完成啦！
-![](deepseek/07-post-26.png)
+![](deepseek/06-post-26.png)
 
 再次打开cherry studio的设置界面,这次选中OpenRouter,把右上角切换按钮打开,填入API密钥。
 
-![](deepseek/07-post-27.png)
+![](deepseek/06-post-27.png)
 
 往下滑找到添加按钮,点击,往里面添加模型ID：deepseek/deepseek-r1:free,其他的不变,保存即可。
 
-![](deepseek/07-post-29.png)
+![](deepseek/06-post-29.png)
 
 
 返回聊天页面,点击最上边的一个切换模型框,选中deepseek-r1:free,就可以与满血版deepseek聊天啦。
 
-![](deepseek/07-post-28.png)
+![](deepseek/06-post-28.png)
 
-![](deepseek/07-post-30.png)
+![](deepseek/06-post-30.png)
 
 截图：
 
-![](deepseek/07-post-31.png)
+![](deepseek/06-post-31.png)

@@ -27,25 +27,25 @@ ai:
 2. 食用方法：
     1. 打开watt toolkit，点上github加速。
 
-        ![加速！](https://post-file.wxiaow.top/02-post-01.png)
+        ![加速！](fuclaude/04-post-01.png)
 
     2. 打开[这个链接](https://huggingface.co/spaces/wangxiaowang/fuclaude)，点击右上角三个点，然后点击duplicate this space，信息填一下，静待一会儿，等到像下图一样，有Running的绿字，就代表成功了
 
-        ![复制空间](https://post-file.wxiaow.top/02-post-02.png)
+        ![复制空间](fuclaude/04-post-02.png)
 
     3. 复制有圈的这行链接，每个人的不一样，也可以复制我的:**wangxiaowang-fuclaude.hf.space**
 
-    ![复制链接](https://post-file.wxiaow.top/02-post-03.png)
+    ![复制链接](fuclaude/04-post-03.png)
 
     d. 打开[cloudflare](https://dash.cloudflare.com/),没有账号的注册一下,注意哈，可能要等好久，实在不行就用点魔法吧。
 
     创建一个新的worker，名字为fuclaude。
 
-    ![创建worker](https://post-file.wxiaow.top/02-post-04.png)
+    ![创建worker](fuclaude/04-post-04.png)
 
     点击编辑代码
 
-    ![编辑代码](https://post-file.wxiaow.top/02-post-05.png)
+    ![编辑代码](fuclaude/04-post-05.png)
 
     在里面填上
 
