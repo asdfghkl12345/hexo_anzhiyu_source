@@ -8,6 +8,7 @@ menu:
     友人帐: /link/ || anzhiyu-icon-link
   #   朋友圈: /fcircle/ || anzhiyu-icon-artstation
     留言板: /comments/ || anzhiyu-icon-envelope
+    最新消息: /messages/ || anzhiyu-icon-bell
 
   我的:
     欣赏音乐: /music/?id=12373023210&server=netease || anzhiyu-icon-music
@@ -1314,7 +1315,7 @@ CDN:
 
   # The CDN provider of third party scripts (第三方 js 的 cdn 配置)
   # option: elemecdn/jsdelivr/unpkg/cdnjs/onmicrosoft/cbd/anheyu/custom
-  third_party_provider: cbd
+  third_party_provider: custom
 
   # Add version number to CDN, true or false
   version: true

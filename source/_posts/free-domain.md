@@ -107,7 +107,7 @@ __界面先别关__，开一个新的界面，此时需要登录[cloudflare](htt
 
 登录过程不演示了，最后显示以下界面:
 
-![](free-domain/07-post-16.png.png)
+![](free-domain/07-post-16.png)
 
 点击加入域，输入域名：
 
