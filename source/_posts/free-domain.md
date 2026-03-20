@@ -95,7 +95,7 @@ hidden : True
 进入以下网址：
 [https://dash.domain.digitalplat.org/panel/main?page=%2Fpanel%2Fregister](https://dash.domain.digitalplat.org/panel/main?page=%2Fpanel%2Fregisters)
 
-搜索你想要的域名，比如我想要fascore132前缀的：
+搜索你想要的域名，比如我想要fascore132.dpdns.org（.qzz.io和.dpdns.org是免费的，其他的需要花马内）：
 
 ![](free-domain/07-post-14.png)
 
@@ -128,3 +128,32 @@ __界面先别关__，开一个新的界面，此时需要登录[cloudflare](htt
 直接`Register!`
 
 然后你就获得了一个免费的域名了！
+
+### GNAME eu.cc域名（目前可用）
+
+打开以下网址:[https://www.gname.vip/zhcn/tld-eu-cc.html](https://www.gname.vip/zhcn/tld-eu-cc.html)
+
+![](free-domain/07-post-21.png)
+
+注册一个账户先(过程省略，没什么好讲的)，点击`立即注册`:
+
+![](free-domain/07-post-22.png)
+
+![](free-domain/07-post-23.png)
+
+确认是：`还需支付 $0.00`，点击确认结算
+
+![](free-domain/07-post-24.png)
+
+可以随便填写（真实或虚假都行）,点击提交充值,然后点击`立即支付`，于是就成功啦！！
+
+![](free-domain/07-post-25.png)
+
+可以托管在cloudflare上，由此修改DNS：
+![](free-domain/07-post-26.png)
+点击修改DNS，然后改成cloudflare给你的DNS地址，这里不再演示  
+静等个几分钟，然后：
+
+![](free-domain/07-post-27.png)
+
+成功啦！！！
