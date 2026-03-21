@@ -2,8 +2,8 @@
 title: 2026年能获得的免费域名，快来白嫖！
 abbrlink: 47852
 date: 2026-01-16 21:58:17
-tags: 
-hidden : True
+tags: [科技]
+categories : [科技]
 ---
 
 ## 前言
